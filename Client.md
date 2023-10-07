@@ -1,5 +1,4 @@
-# jRPC Client
-## Gradle dependency
+# Gradle dependency
 To add the project as gradle dependency, you need to reference it in your dependencies as follows:
 ```groovy
 dependencies {
@@ -16,7 +15,7 @@ repositories {
 }
 ```
 
-## Getting Started
+# Getting Started
 To get started you should instantiate JRPCClient and call the open(); method in your startup code
 ```java
 public class Main {
