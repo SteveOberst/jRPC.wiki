@@ -129,7 +129,7 @@ to it's registered handlers.
 ## Message Handlers
 In order to actually process data, we need to register message handlers that handle incoming requests
 and _respond_ accordingly. Why exactly we should respond to every request is talked about in the
-[Request-Response-Model article](./Request-Response-Model.md).
+[Request-Response-Model article](https://github.com/SteveOberst/jRPC/wiki/Request%E2%80%90Response%E2%80%90Model).
 
 First we should create a conversation class that defines our request, response and
 the handler according to the Request-Response-Model.
