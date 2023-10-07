@@ -235,7 +235,7 @@ public class MyConversation {
         //...
     }
     
-    public static class RespondHandler implements Conversation.ResponseHandler<Request, Response> {
+    public static class ResponseHandler implements Conversation.ResponseHandler<Request, Response> {
         public void onResponse(@NonNull TRequest request, @NonNull MessageContext<TResponse> messageContext) {
             // Handle responses
         }
