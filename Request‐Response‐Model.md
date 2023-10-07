@@ -11,7 +11,7 @@ which will then lead to a callback being invoked.
 
 ## The Idea
 For every data we send out, we want an approval that our data has arrived and that it has been
-processed correctly. Not doing this would mean that we could never be sure that there was no error
+processed correctly. Not doing so would mean that we could never be sure that there was no error
 on the other side and that the operation has succeeded. Therefor we want an approval from the other
 side after every request, to verify that the task has been completed successfully.
 
