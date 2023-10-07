@@ -97,7 +97,7 @@ If you're done configuring the client and everything went well, you should see s
 ```
 
 You can now go ahead and start publishing messages to other clients. For more information visit the 
-[Sending and Receiving data](./Docs/Sending%20and%20Receiving%20data.md) page.
+[Sending and Receiving data](https://github.com/SteveOberst/jRPC/wiki/Client#sending-and-receiving-data) page.
 
 # Sending and Receiving Data
 You have finally configured the client and successfully opened a connection, and now you want
