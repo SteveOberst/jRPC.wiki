@@ -4,3 +4,6 @@ This framework focus around providing a NIO way of Request-Response conversation
 Here you'll learn about how to integrate the Framework into your application.
 
 For people that don't like reading, you can hope right into the [Quick Start]() page to get started using the framework.
+
+# Questions or Help?
+Come talk to me on discord: Sxlver
