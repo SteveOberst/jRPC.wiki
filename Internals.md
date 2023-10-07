@@ -111,7 +111,7 @@ public class JRPCClientChannelHandler extends SimpleChannelInboundHandler<JRPCMe
 Then, in the client the data receivers are called like this:
 ```java
 public class JRPCClient implements DataFolderProvider, ProtocolInformationProvider, LogProvider, DataSource {
-    //....
+    //...
     public void publishMessage(final @NonNull JRPCMessage message) {
         for (final RawDataReceiver dataReceiver : dataReceivers) {
             try {
