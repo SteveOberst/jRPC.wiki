@@ -2,7 +2,7 @@ Conversations probably are the most important part to know about and use properl
 This article focuses on explaining its functionality and how it's supposed to be used.
 
 ## What is a Conversation?
-The `Conversation` class is a fundamental component of the project that manages conversations between a client and a server using Java. It represents a conversation with a request and a response between two partners. This class is designed to handle various aspects of communication, error handling, and response processing.
+The `Conversation` class is a fundamental component of the project that manages conversations between a clients using Java. It represents a conversation with a request and a response between two partners. This class is designed to handle various aspects of communication, error handling, and response processing.
 
 ## Purpose
 
