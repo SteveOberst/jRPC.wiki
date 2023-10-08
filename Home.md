@@ -25,7 +25,7 @@ For people that don't like reading, you can hop right into the [Quick Start](htt
 
 Our framework's performance has been rigorously tested on a AMD Ryzen 9 3900X processor, ensuring it meets the highest standards of efficiency and speed.
 
-### Use Cases:
+### Use Cases
 
 - Web Services
 - Microservices
@@ -36,13 +36,13 @@ Our framework's performance has been rigorously tested on a AMD Ryzen 9 3900X pr
 ### Skyline is the limit
 In our conducted tests we were able to write 2.5 million requests with 114 bytes of data whilst simultaneously receiving responses with 144 bytes of data in 9264 milliseconds with a peak CPU usage of only 30%.
 
-### Get Started:
+### Get Started
 
 1. [Native Java Application](https://github.com/SteveOberst/jRPC/wiki/Client)
 2. [Bukkit](https://github.com/SteveOberst/jRPC/wiki/Bukkit)
 3. [How the internals work](https://github.com/SteveOberst/jRPC/wiki/Internals)
 
-### Conclusion:
+### Conclusion
 
 Empower your applications with high-throughput request handling. Explore our framework today!
 
