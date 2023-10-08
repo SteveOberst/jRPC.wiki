@@ -49,8 +49,8 @@ To use the `Conversation` class effectively, consider the following steps:
 Here's an example of how to create and use a `Conversation` object:
 
 ```java
-// Create a Conversation object
-Conversation<MyRequest, MyResponse> conversation = new Conversation<>(client, request, conversationUID, MyResponse.class);
+// Obtain an instance of the Conversation
+Conversation<MyRequest, MyResponse> conversation = jrpcClient.write(/*...*/);
 
 // Define a custom response handler
 conversation.onResponse((req, response) -> {
