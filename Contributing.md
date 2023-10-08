@@ -1,5 +1,3 @@
-# Contributing to jRPC
-
 Thank you for considering contributing to our project! We welcome contributions from the community to make this project better. Please take a moment to review this document to understand how you can contribute.
 
 ## Table of Contents
