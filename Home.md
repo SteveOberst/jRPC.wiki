@@ -42,9 +42,5 @@ In our conducted tests we were able to write 2.5 million requests with 114 bytes
 2. [Bukkit Plugins](https://github.com/SteveOberst/jRPC/wiki/Bukkit)
 3. [How the internals work](https://github.com/SteveOberst/jRPC/wiki/Internals)
 
-### Conclusion
-
-Empower your applications with high-throughput request handling. Explore our framework today!
-
 ### Questions or Help?
 Come talk to me on discord: Sxlver
