@@ -21,9 +21,9 @@ For people that don't like reading, you can hop right into the [Quick Start](htt
 
 - **Scalability:** Easily scale horizontally to meet growing demands.
 
-### Tested on Ryzen 9 3900X
+### Testing Hardware
 
-Our framework's performance has been rigorously tested on a Ryzen 9 3900X processor, ensuring it meets the highest standards of efficiency and speed.
+Our framework's performance has been rigorously tested on a AMD Ryzen 9 3900X processor, ensuring it meets the highest standards of efficiency and speed.
 
 ### Use Cases:
 
