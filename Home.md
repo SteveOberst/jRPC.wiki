@@ -39,7 +39,7 @@ In our conducted tests we were able to write 2.5 million requests with 114 bytes
 ### Get Started
 
 1. [Native Java Application](https://github.com/SteveOberst/jRPC/wiki/Client)
-2. [Bukkit](https://github.com/SteveOberst/jRPC/wiki/Bukkit)
+2. [Bukkit Plugins](https://github.com/SteveOberst/jRPC/wiki/Bukkit)
 3. [How the internals work](https://github.com/SteveOberst/jRPC/wiki/Internals)
 
 ### Conclusion
