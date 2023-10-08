@@ -10,7 +10,7 @@ Here you'll learn about how to integrate the Framework into your application.
 For people that don't like reading, you can hop right into the [Quick Start](https://github.com/SteveOberst/jRPC/wiki/Client) page to get started using the framework.
 
 
-## Why choose this Framework?
+## About
 ### Features
 
 - **Extreme Throughput:** Achieve exceptional performance, ideal for high-demand scenarios.
