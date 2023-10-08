@@ -3,7 +3,7 @@ Welcome to **jRPC** - A NIO Multithreaded RPC Framework for Java
 This framework focus around providing a NIO way of Request-Response conversations between clients. 
 Here you'll learn about how to integrate the Framework into your application.
 
-For people that don't like reading, you can hope right into the [Quick Start](https://github.com/SteveOberst/jRPC/wiki/Client) page to get started using the framework.
+For people that don't like reading, you can hop right into the [Quick Start](https://github.com/SteveOberst/jRPC/wiki/Client) page to get started using the framework.
 
 
 # Why choose this Framework?
