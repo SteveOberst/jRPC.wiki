@@ -2,7 +2,7 @@ Welcome to **jRPC** - A high performance NIO Multithreaded RPC Framework for Jav
 
 ## Overview
 
-Experience lightning-fast request/response handling with our high-performance framework. Send up to 300,000 requests per second whilst simultaneously efficiently managing responses.
+Experience lightning-fast request/response handling with our high-performance framework. Send up to 150,000 requests per second whilst simultaneously efficiently managing responses.
 
 This framework focus around providing a NIO way of Request-Response conversations between clients. 
 Here you'll learn about how to integrate the Framework into your application.
@@ -34,7 +34,7 @@ Our framework's performance has been rigorously tested on a AMD Ryzen 9 3900X pr
 ... And much more!
 
 ### Skyline is the limit
-In our conducted tests we were able to write 2.5 million requests with 114 bytes of data whilst simultaneously receiving responses with 144 bytes of data in 9264 milliseconds with a peak CPU usage of only 30%.
+In our conducted tests we were able to write 1.5 million requests with 114 bytes of data whilst simultaneously receiving responses with 144 bytes of data in 9264 milliseconds with a peak CPU usage of only 30%.
 
 ### Get Started
 
