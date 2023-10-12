@@ -100,7 +100,7 @@ In this project, we mostly adhere to the standard Oracle coding conventions for 
 
 - Maintain a consistent spacing style around operators (e.g., `+`, `-`, `=`, etc.) for improved readability.
 
-- Methods that require generic Parameters that are not defined on class-level but on method-level there should be a new-line after the generic type parameter.
+- For methods that require generic parameters that are not defined on class-level but on method-level, there should be a new-line after the generic type parameter.
 
 - For very long functions that take a lot of parameters, every parameter should be on their own line append a newline after the opening bracket.
 
