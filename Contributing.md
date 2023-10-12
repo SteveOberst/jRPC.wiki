@@ -131,6 +131,11 @@ if (condition) {
     // Code here
 }
 ```
+### Everything's final
+We follow a principle in which every local and class variable should be decalered __final__ unless there is a reason for it not to be. This has multiple effects such as:
+- clearly communicates your intent
+- allows the compiler and virtual machine to perform minor optimizations
+- clearly flags items which are simpler in behaviour - final says, "If you are looking for complexity, you won't find it here."
 
 ### Comments
 Use meaningful comments to explain complex algorithms, important decisions, or non-trivial code sections.
