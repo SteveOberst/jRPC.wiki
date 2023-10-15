@@ -90,7 +90,7 @@ If you're done configuring the client and everything went well, you should see s
 ```
 [19:11:07] [Server thread/INFO] [JRPCClient] Opening socket...
 [19:11:07] [Server thread/INFO] [JRPCClient] Attempting to connect to localhost:2777
-[19:11:07] [Server thread/INFO] [JRPCClient] Successfully opened connection..
+[19:11:07] [Server thread/INFO] [JRPCClient] Successfully opened connection.
 [19:11:07] [Server thread/INFO] [JRPCClient] Attempting to handshake server localhost:2777. [Auth Token: 3e9cdaa8-0f53-4f28******************]
 [19:11:07] [Server thread/INFO] [JRPCClientChannelHandler] Awaiting handshake response...
 [19:11:07] [nioEventLoopGroup-2-1/INFO] [JRPCClientHandshakeHandler] Successfully authenticated with the server.
