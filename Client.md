@@ -106,7 +106,7 @@ to know how to actually send and receive data? Then this article is for you.
 ## Client initialization
 The framework comes with a ```DefaultMessageProcessor``` that is supposed to handle raw data and
 allow for messages to be processed by handlers without having to think about (de-)serialization of the
-data and error checking. You can also register your own```RawDataReceiver<T>```, however, I wouldn't
+data and error checking. You can also register your own ```RawDataReceiver<T>```, however, I wouldn't
 recommend on doing so unless you want to override the default processors basic logic. To register the
 default message processor you can simply instantiate the class and pass it to the client:
 ```java
