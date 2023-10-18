@@ -217,3 +217,16 @@ public class DefaultMessageProcessor implements RawDataReceiver {
 }
 ``` 
 Note that this is not the full code of the implementation, however, it is the part relevant to explain what is going on in here. First we finally deserialize the ``JRPCMessage``s payload to the packet that is later passed to the handlers. We then see if there are any conversations that are awaiting these data and pass it to it's handlers accordingly. If no conversation is awaiting the data (ergo we're receiving a request) or the overrideHandlers option in the Conversation isn't set to true, we then pass it to the handlers registered in our DefaultMessageProcessor.
+
+# Packet Splitting
+Internally, a length field and netty's [LengthFieldBasedFrameDecoder](https://netty.io/4.0/api/io/netty/handler/codec/LengthFieldBasedFrameDecoder.html) are used to split messages into frames or packets the framework can work with.
+
+This decoder essentially reads the length of the incoming messages and uses this length information to split the messages into meaningful frames or packets. By utilizing the provided length information, it can accurately determine where one message ends and the next one begins. This ensures that the data is properly segmented and processed, allowing for efficient handling and interpretation of network communication.
+
+In essence, the Netty LengthFieldBasedFrameDecoder plays a crucial role in the seamless and effective transfer of data in network applications, enhancing the reliability and performance of the communication process.
+
+This piece of code resembles how it's registered in the pipeline:
+```java
+channel.pipeline().addLast("frame_decoder", new LengthFieldBasedFrameDecoder(Message.MAX_PACKET_LENGTH, 0, 4, 0, 4));
+```
+Here we take a 32 bit integer as length field, which we then strip off the message and pass the frame to the decoder.
