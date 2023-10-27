@@ -6,7 +6,7 @@ dependencies {
     implementation 'com.github.SteveOberst.jRPC:client:<version>'
 }
 ```
-Current version: <>
+Current version: [![](https://jitpack.io/v/SteveOberst/jrpc.svg)](https://jitpack.io/#SteveOberst/jrpc)
 
 In your repositories:
 ```groovy
