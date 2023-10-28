@@ -1,7 +1,7 @@
 ## Foreword
 The bukkit module of this project focuses on providing a base that plugin developers can work with. For the 
 most part, all the magic happens in the JRPCService. It requires the bukkit plugin
-to be installed on the server and to be configured properly. You can get the plugin here.
+to be installed on the server and to be configured properly. You can get the plugin [here](https://github.com/SteveOberst/jRPC/releases/).
 
 ## Gradle dependency
 ```groovy
