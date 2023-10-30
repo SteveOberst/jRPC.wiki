@@ -61,9 +61,6 @@ public class MyPlugin extends JavaPlugin {
 }
 ```
 ## Publishing Data
-Let's take a look at how to write data. In order to publish data to other clients, the ``JRPCService`` 
-provides a few helper methods to publish data.
-
 Let's take a look at an example on how to broadcast messages. First we need to create the conversation model
 and the message handler:
 ```java
