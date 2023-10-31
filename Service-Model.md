@@ -92,5 +92,5 @@ public class PlayerNetworkService extends ServiceDefinition {
 Note that a procedure can also return null in order to _not_ respond to the request at all. Incase the procedure invokes heavy I/O we can set the async parameter in the ``ProcedureImplementation`` annotation to true. This will deploy the load onto another thread, leaving netty's I/O thread with enough capacity to handle new incoming requests. Now, in order to register our service we can simply register it like any other ``MessageHandler``.
 
 ```java
-service.getMessageProcessor().registerHandler(new PlayerNetworkService(service.getClient()));
+messageProcessor.registerHandler(new PlayerNetworkService(service.getClient()));
 ```
