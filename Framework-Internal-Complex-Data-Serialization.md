@@ -10,13 +10,13 @@ The framework leverages GSON's powerful serialization capabilities, which are ba
 GSON internally inspects Java objects and uses reflection to generate the corresponding JSON representation. 
 During serialization, GSON handles complex data structures, such as nested objects and arrays, by recursively traversing the object graph, ensuring a comprehensive and accurate JSON representation.
 
-## Base64 Encoding for Secure Network Transfer
+## Base64 Encoding 
 
 To ensure secure and efficient transmission of serialized data over the network, the framework employs base64 encoding. 
 This step involves encoding the serialized string into a set of ASCII characters, making it suitable for transmission across various network protocols. 
 Base64 encoding not only facilitates data transfer but also enhances data security by preventing data corruption during transmission.
 
-## Custom Type Adapters with CentralGson.PROTOCOL_INSTANCE
+## Custom Type Adapters
 
 The framework provides a CentralGson class that allows users to register custom type adapters. 
 The CentralGson class includes methods such as `registerTypeAdapter` and `rebuild`, which enable users to incorporate custom type adapters into the serialization process. 
