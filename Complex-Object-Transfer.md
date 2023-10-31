@@ -1,4 +1,4 @@
-# Framework Internal Data Serialization with GSON and Base64 Encoding
+# 
 
 ## Introduction
 
