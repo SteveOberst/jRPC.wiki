@@ -1,5 +1,3 @@
-# 
-
 ## Introduction
 
 This document outlines the internal data serialization mechanism employed within our framework. 
