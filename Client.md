@@ -5,15 +5,12 @@ dependencies {
     // For native Java applications
     implementation 'com.github.SteveOberst.jRPC:client:<version>'
 }
-```
-Current version: [![](https://jitpack.io/v/SteveOberst/jrpc.svg)](https://jitpack.io/#SteveOberst/jrpc)
 
-In your repositories:
-```groovy
 repositories {
     maven { url('https://jitpack.io') }   
 }
 ```
+[![](https://jitpack.io/v/SteveOberst/jrpc.svg)](https://jitpack.io/#SteveOberst/jrpc)
 
 # Getting Started
 To get started you should instantiate JRPCClient and call the open(); method in your startup code
