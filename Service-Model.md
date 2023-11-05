@@ -94,3 +94,27 @@ Note that a procedure can also return null in order to _not_ respond to the requ
 ```java
 messageProcessor.registerHandler(new PlayerNetworkService(service.getClient()));
 ```
+
+## Procedure Types
+since v0.3.1 the framework supports different types of procedures in the service model. Now, with the newest version you are no longer required to return a response when receiving a request in your procedure. Methods annotated with ``@ProcedureImplementation`` can now define a ``type()`` parameter in order to change the procedures type and it's behavior.
+
+```java
+public class PlayerNetworkService extends ServiceDefinition {
+    private final JRPCClient client;
+    private final Database<PlayerData> database;
+
+    public PlayerNetworkService(final JRPCClient client, final Database<PlayerData> database) {
+        super(client);
+        this.client = client;
+        this.database = database;
+    }
+
+    // set the type to CONSUMER to not return a response and set async to true in order to deploy I/O onto another thread
+    @ProcedureImplementation(type = ProcedureTypes.CONSUMER, async = true)
+    public void savePlayer(final SavePlayerRequest request) {
+        final PlayerData data = request.playerData;
+        database.save(data);
+    }
+}
+``` 
+If no type has been defined, the default type ``QUERY``, which requires returning a response will be used.
