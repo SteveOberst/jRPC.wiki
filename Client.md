@@ -4,6 +4,7 @@ To add the project as gradle dependency, you need to reference it in your depend
 dependencies {
     // For native Java applications
     implementation 'com.github.SteveOberst.jRPC:client:<version>'
+    implementation 'com.github.SteveOberst.jRPC:core:<version>'
 }
 
 repositories {
